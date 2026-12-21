@@ -1,0 +1,1141 @@
+{
+  "home": [
+    "Education is constantly evolving. Institutions must evolve with it.",
+    "Naavi Edu Consulting works with schools, colleges and educational organisations to strengthen academic practices, develop educators, build effective leadership and create institutions that are prepared for the future.",
+    "From nurturing aspiring teachers to transforming established educational institutions, we bring together educational expertise, practical experience and innovative solutions.",
+    "We don't just recommend what institutions should do differently. We work alongside them to make meaningful improvements happen."
+  ],
+  "direction": [
+    "Education Needs More Than Good Intentions. It Needs the Right Direction.",
+    "A successful educational institution is built on several interconnected elements: capable educators, purposeful curriculum, effective leadership, strong systems and a culture that encourages continuous improvement.",
+    "At Naavi, we help institutions bring these elements together.",
+    "Whether you are planning a new school, developing your faculty, strengthening academic leadership or improving an existing institution, we offer practical solutions designed around your goals."
+  ],
+  "areas": [
+    {
+      "title": "Educator Development",
+      "text": "Building confident, capable and reflective educators through structured professional development."
+    },
+    {
+      "title": "Academic Excellence",
+      "text": "Strengthening curriculum, teaching practices, assessment and learning experiences."
+    },
+    {
+      "title": "Leadership Development",
+      "text": "Equipping institutional leaders to manage people, guide academic direction and lead change."
+    },
+    {
+      "title": "Institutional Improvement",
+      "text": "Improving school systems, operational processes, accountability and institutional effectiveness."
+    },
+    {
+      "title": "New Institution Development",
+      "text": "Supporting education entrepreneurs and promoters in planning and establishing new educational institutions."
+    },
+    {
+      "title": "Technology Solutions",
+      "text": "Developing customised digital solutions that simplify institutional management and academic processes."
+    }
+  ],
+  "divisions": [
+    {
+      "title": "Educator Excellence",
+      "summary": "Developing the people who make education meaningful.",
+      "description": "Faculty training, professional development, workshops, seminars and teacher-readiness programmes.",
+      "headline": "Developing the People Who Shape the Future.",
+      "intro": [
+        "The quality of education is closely connected to the confidence, competence and commitment of its educators.",
+        "Our Educator Excellence division focuses on professional development at different stages of an educator's journey, from aspiring teachers to experienced faculty members."
+      ],
+      "services": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "title": "Institutional Excellence",
+      "summary": "Strengthening the systems that make institutions successful.",
+      "description": "Curriculum development, leadership development, school improvement and operational consultancy.",
+      "headline": "Strengthening the Academic and Leadership Foundations of Institutions.",
+      "intro": [
+        "A good institution needs more than committed teachers. It requires a clear academic direction, effective leadership and systems that support consistent performance.",
+        "Our Institutional Excellence division works with educational managements and leadership teams to strengthen these foundations."
+      ],
+      "services": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "title": "Institutional Development",
+      "summary": "Helping educational institutions take their next big step.",
+      "description": "New school setup, institutional transformation, strategic planning and technology enablement.",
+      "headline": "Building New Institutions. Transforming Existing Ones.",
+      "intro": [
+        "Educational institutions evolve through different stages. Some are just beginning their journey, while others need a fresh direction to remain relevant and competitive.",
+        "Our Institutional Development division supports both."
+      ],
+      "services": [
+        6
+      ]
+    }
+  ],
+  "about": [
+    "We Believe Every Institution Has the Potential to Be Better.",
+    "Naavi Edu Consulting was founded on the belief that meaningful educational improvement begins with strengthening the people and systems responsible for delivering education.",
+    "We recognise that every institution is different. A newly established school has different needs from a school that has been operating for decades. A first-year teacher requires different support from an experienced academic leader.",
+    "Our approach reflects these differences.",
+    "We combine educational knowledge, practical institutional understanding, professional development and technology-enabled solutions to help educational organisations address their challenges and achieve their aspirations."
+  ],
+  "purpose": [
+    {
+      "title": "Our Vision",
+      "text": "To contribute to an education ecosystem where institutions are well-led, educators are empowered and learning is meaningful."
+    },
+    {
+      "title": "Our Mission",
+      "text": "To strengthen educational institutions through professional development, academic innovation, effective management and sustainable improvement."
+    }
+  ],
+  "difference": [
+    {
+      "title": "We Understand the Classroom and the Institution.",
+      "text": "Our work considers both the educator's everyday experience and the management's larger institutional objectives."
+    },
+    {
+      "title": "We Focus on Implementation.",
+      "text": "Recommendations are valuable only when they translate into better practices. We prioritise practical, achievable solutions."
+    },
+    {
+      "title": "We Recognise That People Drive Progress.",
+      "text": "Our approach places educators, leaders and institutional teams at the centre of development."
+    },
+    {
+      "title": "We Believe Improvement Is Continuous.",
+      "text": "Institutional development is not a one-time exercise. It requires reflection, action, review and refinement."
+    }
+  ],
+  "services": [
+    {
+      "slug": "workshops",
+      "title": "Faculty Workshops & Seminars",
+      "headline": "New Perspectives. Better Teaching. More Meaningful Learning.",
+      "intro": [
+        "Professional development should challenge educators to think differently, explore new approaches and reflect on their classroom practices.",
+        "Naavi designs and conducts interactive workshops, seminars and professional learning sessions that encourage educators to move beyond routine teaching.",
+        "Our programmes combine discussions, practical activities, collaborative learning and classroom-oriented applications."
+      ],
+      "groups": [
+        {
+          "title": "Key Programme Areas",
+          "intro": [],
+          "items": [
+            "Critical Thinking and Higher-Order Thinking Skills",
+            "Concept-Based Teaching and Learning",
+            "Experiential and Activity-Based Learning",
+            "Classroom Engagement and Student Participation",
+            "Assessment for Learning",
+            "Classroom Management Strategies",
+            "Differentiated Instruction",
+            "Technology Integration in Teaching",
+            "Communication and Professional Effectiveness",
+            "Developing Inquiry-Based Learning Environments"
+          ],
+          "after": []
+        },
+        {
+          "title": "Our Delivery Formats",
+          "intro": [],
+          "items": [
+            "One-day and half-day workshops",
+            "Subject-specific seminars",
+            "Online faculty development sessions",
+            "Institutional professional development days",
+            "Customised workshop series"
+          ],
+          "after": []
+        },
+        {
+          "title": "Who Should Participate?",
+          "intro": [
+            "Teachers, academic coordinators, department heads, school leaders and faculty members from educational institutions."
+          ],
+          "items": [],
+          "after": []
+        }
+      ],
+      "faq": [
+        {
+          "title": "Can workshops be customised for our institution?",
+          "text": "Yes. We develop programmes based on the institution's academic objectives, faculty profile and specific development requirements."
+        },
+        {
+          "title": "Are the programmes suitable for experienced teachers?",
+          "text": "Yes. Our workshops cater to both new and experienced educators. The content and activities are adapted to the participants' professional experience."
+        },
+        {
+          "title": "Can workshops be conducted online?",
+          "text": "Yes. We offer in-person, online and hybrid sessions."
+        },
+        {
+          "title": "Can we select specific topics?",
+          "text": "Certainly. Institutions can choose from our existing programme areas or request a customised workshop."
+        },
+        {
+          "title": "Do you conduct workshops throughout the academic year?",
+          "text": "Yes. We can organise a series of workshops aligned with the institution's annual professional development calendar."
+        }
+      ]
+    },
+    {
+      "slug": "faculty-training",
+      "title": "Faculty Training & Professional Development",
+      "headline": "From Teaching Experience to Teaching Excellence.",
+      "intro": [
+        "Teaching is a continuously evolving profession. Educators need regular opportunities to strengthen their knowledge, refine their methods and respond to changing student needs.",
+        "Naavi offers structured faculty development programmes that go beyond isolated training sessions.",
+        "We work with institutions to create continuous professional development plans that improve teaching competencies and encourage a culture of professional learning."
+      ],
+      "groups": [
+        {
+          "title": "Our Training Areas",
+          "intro": [],
+          "items": [
+            "New Teacher Induction and Orientation",
+            "Pedagogical Skills Development",
+            "Lesson Planning and Instructional Design",
+            "Classroom Management and Student Engagement",
+            "Teaching Methodologies",
+            "Assessment and Evaluation",
+            "Student Psychology and Learning Behaviour",
+            "Inclusive Teaching Practices",
+            "Teacher Observation and Feedback",
+            "Professional Ethics and Responsibilities",
+            "Digital Teaching and Technology Integration"
+          ],
+          "after": []
+        },
+        {
+          "title": "The Educator Development Journey",
+          "intro": [
+            "A structured academic-year programme that includes:"
+          ],
+          "items": [
+            "Initial faculty needs assessment.",
+            "Identification of individual and institutional development priorities.",
+            "Planned training sessions throughout the academic year.",
+            "Practical classroom assignments and applications.",
+            "Teacher reflection and feedback.",
+            "Progress reviews and recommendations."
+          ],
+          "after": [
+            "The objective is to make professional development a continuous institutional practice rather than an occasional activity."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "title": "Do you provide year-long faculty development programmes?",
+          "text": "Yes. We design academic-year programmes with planned sessions, practical assignments and periodic reviews."
+        },
+        {
+          "title": "Can programmes be conducted for individual schools or school groups?",
+          "text": "Yes. We work with individual institutions as well as multi-campus educational groups."
+        },
+        {
+          "title": "Do you evaluate teacher performance?",
+          "text": "We can help institutions establish teacher observation frameworks, professional development indicators, feedback mechanisms and individual improvement plans."
+        },
+        {
+          "title": "How frequently are training sessions conducted?",
+          "text": "The frequency depends on the institution's requirements. Programmes can include monthly, quarterly or more intensive engagements."
+        },
+        {
+          "title": "Do you provide support between training sessions?",
+          "text": "Yes. Depending on the engagement, we can provide follow-up resources, assignments, online interactions and progress reviews."
+        }
+      ]
+    },
+    {
+      "slug": "teacher-readiness",
+      "title": "B.Ed. Fresher Development Programme",
+      "headline": "From Qualified Graduates to Classroom-Ready Educators.",
+      "intro": [
+        "A teaching qualification provides the foundation. Real classroom confidence comes from preparation, practice and professional guidance.",
+        "Many aspiring teachers enter the job market with theoretical knowledge but limited exposure to the everyday expectations of a school environment.",
+        "Our B.Ed. Fresher Development Programme bridges this gap.",
+        "It is designed to prepare aspiring educators for the practical realities of teaching and help them transition confidently into professional roles."
+      ],
+      "groups": [
+        {
+          "title": "Programme Modules",
+          "intro": [],
+          "items": [],
+          "after": []
+        },
+        {
+          "title": "Understanding the School Environment",
+          "intro": [],
+          "items": [
+            "School structure and functioning",
+            "Professional expectations and responsibilities",
+            "Understanding institutional culture"
+          ],
+          "after": []
+        },
+        {
+          "title": "Teaching and Classroom Readiness",
+          "intro": [],
+          "items": [
+            "Lesson planning and preparation",
+            "Teaching methodologies",
+            "Classroom management",
+            "Student engagement",
+            "Teaching demonstrations and simulations"
+          ],
+          "after": []
+        },
+        {
+          "title": "Understanding Learners",
+          "intro": [],
+          "items": [
+            "Child and adolescent development",
+            "Learning behaviour",
+            "Student psychology",
+            "Inclusive classroom practices"
+          ],
+          "after": []
+        },
+        {
+          "title": "Assessment and Academic Responsibilities",
+          "intro": [],
+          "items": [
+            "Assessment methods",
+            "Evaluation and feedback",
+            "Academic documentation",
+            "Student progress monitoring"
+          ],
+          "after": []
+        },
+        {
+          "title": "Professional Development",
+          "intro": [],
+          "items": [
+            "Communication skills",
+            "Presentation and interview preparation",
+            "Professional ethics",
+            "Working with parents and colleagues",
+            "Confidence-building exercises"
+          ],
+          "after": []
+        },
+        {
+          "title": "The Naavi Advantage",
+          "intro": [
+            "The programme focuses on what aspiring teachers need to know before entering a school, not merely what they have already studied during their teacher education."
+          ],
+          "items": [],
+          "after": []
+        }
+      ],
+      "faq": [
+        {
+          "title": "Who can enrol in this programme?",
+          "text": "B.Ed. graduates, final-year B.Ed. students and aspiring educators who want to strengthen their professional readiness."
+        },
+        {
+          "title": "Is the programme only for fresh graduates?",
+          "text": "It is primarily designed for freshers, although other aspiring educators may also participate."
+        },
+        {
+          "title": "Does it include practical teaching?",
+          "text": "Yes. The programme can include teaching demonstrations, simulated classroom situations, lesson preparation and practical assignments."
+        },
+        {
+          "title": "Does the programme guarantee employment?",
+          "text": "No. It is designed to improve teaching readiness, confidence and employability, but employment depends on individual performance and institutional recruitment requirements."
+        },
+        {
+          "title": "Can B.Ed. colleges engage Naavi to train their students?",
+          "text": "Yes. We work with Colleges of Education to organise structured fresher development programmes, workshops and professional readiness sessions."
+        }
+      ]
+    },
+    {
+      "slug": "curriculum",
+      "title": "Curriculum Development & Academic Design",
+      "headline": "A Curriculum Should Do More Than Cover a Syllabus. It Should Shape Learning.",
+      "intro": [
+        "A curriculum defines what students learn, how they learn and how their progress is understood.",
+        "At Naavi, we help institutions develop and strengthen curriculum frameworks that connect learning objectives, teaching practices and assessment.",
+        "Our work focuses on creating academic structures that are meaningful, coherent and practical for educators to implement."
+      ],
+      "groups": [
+        {
+          "title": "Our Services",
+          "intro": [],
+          "items": [],
+          "after": []
+        },
+        {
+          "title": "Curriculum Development",
+          "intro": [],
+          "items": [
+            "Curriculum design and structuring",
+            "Curriculum review and improvement",
+            "Subject-wise academic planning",
+            "Curriculum mapping",
+            "Grade-wise learning progression"
+          ],
+          "after": []
+        },
+        {
+          "title": "Teaching and Learning Design",
+          "intro": [],
+          "items": [
+            "Learning outcomes and competencies",
+            "Lesson planning frameworks",
+            "Teaching and learning resources",
+            "Concept-based learning",
+            "Inquiry and experiential learning"
+          ],
+          "after": []
+        },
+        {
+          "title": "Assessment Design",
+          "intro": [],
+          "items": [
+            "Assessment frameworks",
+            "Formative and summative assessment",
+            "Competency-based assessment",
+            "Learning progress indicators",
+            "Assessment tools and rubrics"
+          ],
+          "after": []
+        },
+        {
+          "title": "International Curriculum Support",
+          "intro": [],
+          "items": [
+            "Cambridge curriculum guidance",
+            "IB programme development support",
+            "Curriculum alignment and documentation",
+            "Institutional preparation for relevant programme authorisation and evaluation processes",
+            "Academic planning and teacher orientation"
+          ],
+          "after": []
+        },
+        {
+          "title": "Our Curriculum Philosophy",
+          "intro": [
+            "We believe a well-designed curriculum must be:"
+          ],
+          "items": [
+            "Relevant to the learners.",
+            "Clear in its learning objectives.",
+            "Practical for teachers to implement.",
+            "Consistent across grades and subjects.",
+            "Supported by meaningful assessment."
+          ],
+          "after": []
+        }
+      ],
+      "faq": [
+        {
+          "title": "Can Naavi develop a complete curriculum from scratch?",
+          "text": "Yes. We work with institutions to understand their vision, academic requirements and learner profile before developing an appropriate curriculum framework."
+        },
+        {
+          "title": "Do you work with CBSE, ICSE and State Board schools?",
+          "text": "Yes. Our services can be adapted to different board requirements and institutional academic objectives."
+        },
+        {
+          "title": "Do you provide Cambridge and IB curriculum support?",
+          "text": "Yes. We provide academic planning, curriculum guidance, documentation and institutional preparation support relevant to these frameworks."
+        },
+        {
+          "title": "Can you help review an existing curriculum?",
+          "text": "Yes. We assess the existing structure, identify gaps and recommend improvements in learning progression, teaching practices and assessment."
+        },
+        {
+          "title": "Do you provide lesson plans and teaching resources?",
+          "text": "Yes. These can be included in the project scope depending on the institution's requirements."
+        }
+      ]
+    },
+    {
+      "slug": "leadership",
+      "title": "Leadership Development",
+      "headline": "Leading Schools Is Different from Managing Schools.",
+      "intro": [
+        "Educational leaders are responsible for more than daily administration. They influence academic quality, organisational culture, teacher performance and the direction of the institution.",
+        "Our leadership programmes are designed to develop confident and capable educational leaders who can translate institutional vision into everyday practice."
+      ],
+      "groups": [
+        {
+          "title": "Who We Develop",
+          "intro": [],
+          "items": [
+            "Principals and Headmasters",
+            "Vice-Principals",
+            "Academic Coordinators",
+            "Department Heads",
+            "Early Years Leaders",
+            "Emerging Educational Leaders",
+            "Institutional Management Teams"
+          ],
+          "after": []
+        },
+        {
+          "title": "Our Leadership Development Areas",
+          "intro": [],
+          "items": [],
+          "after": []
+        },
+        {
+          "title": "Academic Leadership",
+          "intro": [],
+          "items": [
+            "Building an academic vision",
+            "Monitoring teaching and learning",
+            "Curriculum implementation",
+            "Academic quality assurance"
+          ],
+          "after": []
+        },
+        {
+          "title": "People Leadership",
+          "intro": [],
+          "items": [
+            "Managing and developing teams",
+            "Staff motivation and engagement",
+            "Conflict resolution",
+            "Delegation and accountability"
+          ],
+          "after": []
+        },
+        {
+          "title": "Institutional Management",
+          "intro": [],
+          "items": [
+            "Strategic planning",
+            "Performance management",
+            "Decision-making",
+            "Organisational communication",
+            "Change management"
+          ],
+          "after": []
+        },
+        {
+          "title": "Culture and Continuous Improvement",
+          "intro": [],
+          "items": [
+            "Building a positive school culture",
+            "Strengthening collaboration",
+            "Managing institutional change",
+            "Developing leadership pipelines"
+          ],
+          "after": []
+        },
+        {
+          "title": "The Naavi Leadership Programme",
+          "intro": [
+            "A structured development initiative combining leadership workshops, practical institutional assignments, reflection and guided discussions."
+          ],
+          "items": [],
+          "after": [
+            "Our objective is to help leaders become more effective in managing both the academic and organisational dimensions of their institutions."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "title": "Who should participate in leadership training?",
+          "text": "Principals, vice-principals, coordinators, department heads and emerging leaders."
+        },
+        {
+          "title": "Can leadership programmes be designed for an entire school management team?",
+          "text": "Yes. We can develop programmes for leadership teams to improve alignment, communication and institutional decision-making."
+        },
+        {
+          "title": "Are the programmes theoretical or practical?",
+          "text": "We emphasise practical application through case studies, scenarios, discussions, institutional assignments and real-world challenges."
+        },
+        {
+          "title": "Can Naavi provide continuous leadership development?",
+          "text": "Yes. We offer ongoing programmes with periodic training, leadership reviews and development activities."
+        },
+        {
+          "title": "Can you help prepare teachers for future leadership roles?",
+          "text": "Yes. We can design emerging-leader programmes to help experienced educators develop the competencies needed for leadership responsibilities."
+        }
+      ]
+    },
+    {
+      "slug": "school-improvement",
+      "title": "School Improvement & Operations",
+      "headline": "Better Schools Are Built Through Better Systems.",
+      "intro": [
+        "Even well-established institutions can experience challenges relating to academic consistency, staff performance, communication, accountability and operational efficiency.",
+        "Sometimes the issue is not a lack of effort but a lack of clearly defined systems.",
+        "Naavi works with existing educational institutions to understand how they function, identify areas that require improvement and develop practical solutions."
+      ],
+      "groups": [
+        {
+          "title": "Our Areas of Intervention",
+          "intro": [],
+          "items": [],
+          "after": []
+        },
+        {
+          "title": "Institutional Assessment",
+          "intro": [],
+          "items": [
+            "Review of existing practices",
+            "Academic and operational assessment",
+            "Identification of institutional gaps",
+            "Review of organisational structures"
+          ],
+          "after": []
+        },
+        {
+          "title": "Academic Improvement",
+          "intro": [],
+          "items": [
+            "Academic monitoring systems",
+            "Lesson observation frameworks",
+            "Teaching quality improvement",
+            "Academic planning and review",
+            "Student progress monitoring"
+          ],
+          "after": []
+        },
+        {
+          "title": "People and Performance",
+          "intro": [],
+          "items": [
+            "Staff roles and responsibilities",
+            "Teacher performance frameworks",
+            "Accountability systems",
+            "Staff development planning",
+            "Leadership and team alignment"
+          ],
+          "after": []
+        },
+        {
+          "title": "Operational Improvement",
+          "intro": [],
+          "items": [
+            "Administrative procedures",
+            "Standard Operating Procedures (SOPs)",
+            "Communication systems",
+            "Parent engagement processes",
+            "Internal reporting and documentation",
+            "Workflow improvement"
+          ],
+          "after": []
+        },
+        {
+          "title": "The Naavi Institutional Health Check",
+          "intro": [
+            "An organised review of the institution covering:"
+          ],
+          "items": [
+            "Academic practices.",
+            "Faculty development and performance.",
+            "Leadership and management.",
+            "Administrative systems.",
+            "Institutional communication.",
+            "Overall organisational effectiveness."
+          ],
+          "after": [
+            "The outcome is an Institutional Improvement Report identifying strengths, gaps, priorities and recommended interventions."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "title": "Can Naavi assess an institution that is already functioning successfully?",
+          "text": "Yes. Institutional assessment is not limited to struggling schools. It can also identify opportunities for further improvement and future development."
+        },
+        {
+          "title": "Do you conduct institutional audits?",
+          "text": "We conduct structured academic, operational and organisational assessments. These are consultancy reviews, not statutory audits or regulatory certifications."
+        },
+        {
+          "title": "Can you help develop school policies and SOPs?",
+          "text": "Yes. We assist in preparing practical institutional policies, procedures and operational guidelines."
+        },
+        {
+          "title": "Will Naavi implement the recommendations?",
+          "text": "We can support institutions through implementation, staff orientation, process development and periodic reviews, depending on the engagement."
+        },
+        {
+          "title": "Can you work with large school groups?",
+          "text": "Yes. We can work with multi-campus institutions to establish consistent systems while recognising the individual needs of each campus."
+        }
+      ]
+    },
+    {
+      "slug": "school-setup",
+      "title": "New School Setup & Institutional Transformation",
+      "headline": "From an Educational Vision to a Functioning Institution.",
+      "intro": [
+        "Establishing a school requires more than infrastructure and a curriculum. It requires a clear educational philosophy, a viable institutional plan, capable leadership, the right people and well-defined operational systems.",
+        "Naavi works with education entrepreneurs, trusts, promoters and existing managements to guide the institutional development process."
+      ],
+      "groups": [
+        {
+          "title": "PART A: NEW SCHOOL SETUP",
+          "intro": [
+            "Turning an Idea into an Institution."
+          ],
+          "items": [],
+          "after": [
+            "We support new school promoters through the planning and development journey."
+          ]
+        },
+        {
+          "title": "Concept and Strategic Planning",
+          "intro": [],
+          "items": [
+            "Institutional vision and educational philosophy",
+            "Target audience and market positioning",
+            "Educational board and curriculum guidance",
+            "Institutional structure and proposed offerings",
+            "Initial feasibility considerations"
+          ],
+          "after": []
+        },
+        {
+          "title": "Academic Planning",
+          "intro": [],
+          "items": [
+            "Curriculum framework",
+            "Academic structure and grade planning",
+            "Teaching and learning philosophy",
+            "Academic policies and systems"
+          ],
+          "after": []
+        },
+        {
+          "title": "Infrastructure and Resource Planning",
+          "intro": [],
+          "items": [
+            "Functional space and facility planning inputs",
+            "Classroom and learning environment requirements",
+            "Laboratory, library and activity-space planning",
+            "Technology requirements"
+          ],
+          "after": []
+        },
+        {
+          "title": "Human Resource Planning",
+          "intro": [],
+          "items": [
+            "Staffing structure",
+            "Recruitment planning",
+            "Job roles and responsibilities",
+            "Teacher induction and orientation"
+          ],
+          "after": []
+        },
+        {
+          "title": "Operational Readiness",
+          "intro": [],
+          "items": [
+            "School policies and SOPs",
+            "Administrative processes",
+            "Parent communication systems",
+            "Academic calendars",
+            "Pre-opening preparation"
+          ],
+          "after": []
+        },
+        {
+          "title": "Launch and Initial Support",
+          "intro": [],
+          "items": [
+            "Institutional readiness assessment",
+            "Staff training",
+            "Academic implementation support",
+            "Initial operational review"
+          ],
+          "after": []
+        },
+        {
+          "title": "PART B: INSTITUTIONAL TRANSFORMATION",
+          "intro": [
+            "Helping Established Institutions Rediscover Their Potential."
+          ],
+          "items": [],
+          "after": [
+            "An institution does not need to start over to become better. Sometimes it needs to reassess its direction, strengthen its people and rebuild its systems.",
+            "Our institutional transformation services focus on creating a clear and achievable pathway for improvement."
+          ]
+        },
+        {
+          "title": "Our Transformation Framework",
+          "intro": [],
+          "items": [
+            "Institutional assessment and diagnosis",
+            "Strategic repositioning and development planning",
+            "Academic and curriculum improvement",
+            "Leadership restructuring and development",
+            "Faculty performance and professional development",
+            "Operational and administrative improvement",
+            "Technology integration",
+            "Implementation monitoring and review"
+          ],
+          "after": []
+        },
+        {
+          "title": "The Naavi Transformation Roadmap",
+          "intro": [
+            "Every transformation engagement begins with a clear understanding of the institution's current position and desired future."
+          ],
+          "items": [],
+          "after": [
+            "We then create a prioritised roadmap with defined objectives, responsibilities, implementation stages and review mechanisms."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "title": "Can Naavi help someone who is planning to establish their first school?",
+          "text": "Yes. We support new promoters from the initial concept and planning stages through academic and operational readiness."
+        },
+        {
+          "title": "Can you help select an appropriate education board?",
+          "text": "Yes. We provide guidance based on the promoter's vision, target audience, proposed academic structure and institutional objectives."
+        },
+        {
+          "title": "Do you help with statutory approvals?",
+          "text": "We provide guidance on documentation, planning and relevant compliance requirements. Formal approvals and certifications must be obtained from the appropriate authorities and authorised professionals."
+        },
+        {
+          "title": "Can you transform an existing school that is facing operational or academic challenges?",
+          "text": "Yes. We begin with an institutional assessment and develop a structured improvement and transformation plan."
+        },
+        {
+          "title": "Do you offer support after the school starts functioning?",
+          "text": "Yes. We can provide ongoing academic, leadership and operational advisory support."
+        },
+        {
+          "title": "Can you work with educational trusts and groups operating multiple institutions?",
+          "text": "Yes. We can assist with group-level planning, institutional standardisation, leadership development and campus-level improvement."
+        }
+      ]
+    },
+    {
+      "slug": "edutech",
+      "title": "Naavi EduTech Solutions",
+      "headline": "Technology That Understands Education.",
+      "intro": [
+        "Technology should make educational institutions more effective, not add unnecessary complexity to their daily operations.",
+        "Naavi works towards bridging the gap between educational requirements and practical technology solutions.",
+        "We support institutions in identifying technology needs and developing customised digital tools that improve academic and administrative processes."
+      ],
+      "groups": [
+        {
+          "title": "Our Solutions",
+          "intro": [],
+          "items": [],
+          "after": []
+        },
+        {
+          "title": "Academic Management",
+          "intro": [],
+          "items": [
+            "Digital academic monitoring",
+            "Learning progress tracking",
+            "Academic reporting tools"
+          ],
+          "after": []
+        },
+        {
+          "title": "Faculty Management",
+          "intro": [],
+          "items": [
+            "Faculty attendance and tracking",
+            "Teacher performance monitoring",
+            "Professional development records"
+          ],
+          "after": []
+        },
+        {
+          "title": "Institutional Operations",
+          "intro": [],
+          "items": [
+            "Customised management applications",
+            "Digital documentation and workflows",
+            "Administrative reporting systems"
+          ],
+          "after": []
+        },
+        {
+          "title": "Custom Technology Development",
+          "intro": [],
+          "items": [
+            "Institution-specific software solutions",
+            "Tailor-made digital platforms",
+            "Workflow automation",
+            "Technology integration and implementation support"
+          ],
+          "after": []
+        },
+        {
+          "title": "Our Approach",
+          "intro": [
+            "We begin by understanding the institution's requirements, identify where technology can add value and work towards a solution that fits its actual operating environment."
+          ],
+          "items": [],
+          "after": [
+            "We believe technology should adapt to the institution's needs, not the other way around."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "title": "Does Naavi provide ready-made school management software?",
+          "text": "Our focus includes customised solutions based on institutional requirements. The suitability of any existing or new platform will be assessed during consultation."
+        },
+        {
+          "title": "Can you develop software specifically for our institution?",
+          "text": "Yes. We work towards identifying requirements and coordinating the development of tailor-made digital solutions."
+        },
+        {
+          "title": "Can technology solutions be integrated with existing processes?",
+          "text": "Yes. We assess the existing workflows and available systems before recommending an appropriate approach."
+        },
+        {
+          "title": "Do you provide support after implementation?",
+          "text": "Implementation support and ongoing maintenance arrangements can be included in the agreed project scope."
+        }
+      ]
+    }
+  ],
+  "approach": [
+    "Every Institution Is Different. Our Approach Reflects That.",
+    "We don't believe in offering the same solution to every institution.",
+    "Our process is designed to understand the institution, identify its priorities and create a practical path forward."
+  ],
+  "steps": [
+    {
+      "title": "DISCOVER – Understanding Your Institution",
+      "text": "We begin with a conversation to understand your vision, challenges, current practices and expectations."
+    },
+    {
+      "title": "DIAGNOSE – Identifying What Needs to Change",
+      "text": "We assess existing systems, identify gaps and determine areas where improvement can create the greatest value."
+    },
+    {
+      "title": "DESIGN – Creating a Practical Plan",
+      "text": "We develop a customised programme or institutional roadmap with clear priorities, objectives and timelines."
+    },
+    {
+      "title": "DELIVER – Turning Plans into Practice",
+      "text": "We work with your team through workshops, training, advisory support, implementation and institutional development."
+    },
+    {
+      "title": "DEVELOP – Making Improvement Sustainable",
+      "text": "We review progress, gather feedback and identify opportunities for continuous improvement."
+    }
+  ],
+  "commitment": "Our commitment is to make every engagement purposeful, practical and relevant to the institution.",
+  "partners": [
+    "Supporting Every Stage of the Education Journey.",
+    "Naavi works with organisations and individuals who are committed to improving the quality of education."
+  ],
+  "audiences": [
+    {
+      "title": "Preschools and Early Years Institutions",
+      "text": "Strengthening early childhood learning, educator capabilities, curriculum and institutional practices."
+    },
+    {
+      "title": "CBSE, ICSE and State Board Schools",
+      "text": "Supporting academic development, faculty training, leadership and operational improvement."
+    },
+    {
+      "title": "Cambridge and IB Schools",
+      "text": "Supporting curriculum development, programme preparation, academic planning and professional development."
+    },
+    {
+      "title": "Colleges and Higher Education Institutions",
+      "text": "Faculty development, leadership programmes, professional workshops and academic improvement initiatives."
+    },
+    {
+      "title": "Colleges of Education",
+      "text": "Preparing future educators through B.Ed. fresher development, teaching-readiness programmes and professional skills training."
+    },
+    {
+      "title": "Educational Trusts and School Groups",
+      "text": "Supporting institutional planning, group-level development, standardisation and transformation."
+    },
+    {
+      "title": "New School Promoters",
+      "text": "Helping education entrepreneurs translate their institutional vision into a structured development plan."
+    }
+  ],
+  "programmes": [
+    "More Than Services. Structured Development Experiences.",
+    "To make Naavi's offerings more recognisable, we are developing a set of signature initiatives that institutions can engage with independently or as part of larger consulting assignments."
+  ],
+  "initiatives": [
+    {
+      "title": "The Educator Development Journey",
+      "text": "A continuous professional development programme for teachers, with structured learning, practical application and periodic reviews."
+    },
+    {
+      "title": "The Naavi Institutional Health Check",
+      "text": "A structured review of academic, operational, leadership and organisational practices, resulting in a practical improvement report."
+    },
+    {
+      "title": "The Emerging Leaders Programme",
+      "text": "A development initiative for teachers and academic coordinators preparing to take on leadership responsibilities."
+    },
+    {
+      "title": "The Classroom Excellence Series",
+      "text": "A collection of interactive workshops focused on teaching methods, student engagement, conceptual understanding and classroom effectiveness."
+    },
+    {
+      "title": "The Teacher Readiness Programme",
+      "text": "A practical development programme for B.Ed. graduates and aspiring educators preparing to enter the teaching profession."
+    },
+    {
+      "title": "The School Launchpad",
+      "text": "A structured advisory programme for education entrepreneurs planning to establish a new school."
+    },
+    {
+      "title": "The Institutional Transformation Roadmap",
+      "text": "A customised development plan for existing institutions seeking significant academic, operational or organisational improvement."
+    }
+  ],
+  "why": "Because Educational Improvement Should Be Practical, Not Complicated.",
+  "benefits": [
+    {
+      "title": "A Holistic Education Perspective",
+      "text": "We look at education as a connected ecosystem involving educators, curriculum, leadership, learners, operations and technology."
+    },
+    {
+      "title": "Customised Engagements",
+      "text": "We understand your institution before recommending solutions."
+    },
+    {
+      "title": "Practical and Relevant Learning",
+      "text": "Our training programmes focus on real challenges faced by educators and institutional leaders."
+    },
+    {
+      "title": "People and Systems Together",
+      "text": "We recognise that good systems need capable people, and capable people need the right systems."
+    },
+    {
+      "title": "Flexible Engagement Models",
+      "text": "From a single workshop to an annual professional development programme or a comprehensive institutional transformation project, our engagements are structured around your needs."
+    },
+    {
+      "title": "A Long-Term Perspective",
+      "text": "Our objective is not simply to complete a project but to help institutions develop the capabilities needed for sustained improvement."
+    }
+  ],
+  "faq": [
+    {
+      "title": "What exactly does Naavi Edu Consulting do?",
+      "text": "Naavi provides educational consulting and professional development services to schools, colleges, teacher education institutions and educational organisations. Our services cover faculty development, curriculum design, leadership training, school improvement, new school setup, institutional transformation and technology solutions."
+    },
+    {
+      "title": "Which institutions can approach Naavi?",
+      "text": "Preschools, CBSE, ICSE and State Board schools, Cambridge and IB institutions, colleges, Colleges of Education, educational trusts, school groups and new school promoters."
+    },
+    {
+      "title": "Does Naavi work only with schools?",
+      "text": "No. While schools and early years institutions are important areas of focus, we also work with colleges, teacher education institutions and other educational organisations."
+    },
+    {
+      "title": "Are your services available as individual engagements or annual programmes?",
+      "text": "Both. Institutions can engage us for individual workshops, specific projects, structured development programmes or long-term consulting arrangements."
+    },
+    {
+      "title": "Can we customise the scope of services?",
+      "text": "Yes. Our services are flexible and can be combined to address specific institutional requirements."
+    },
+    {
+      "title": "Do you offer online and offline programmes?",
+      "text": "Yes. We offer in-person, online and hybrid delivery models."
+    },
+    {
+      "title": "Does Naavi work with institutions outside Karnataka?",
+      "text": "Yes. Our initial focus is Karnataka, with the intention of expanding our services to institutions across India."
+    },
+    {
+      "title": "Can a school engage Naavi for multiple services?",
+      "text": "Absolutely. For example, an institution may engage us for curriculum development, faculty training and leadership development under one coordinated engagement."
+    },
+    {
+      "title": "Do you provide annual retainers for educational institutions?",
+      "text": "Yes. We offer ongoing consultancy and professional development arrangements based on the services, frequency of engagement and scope of work."
+    },
+    {
+      "title": "How are consultancy fees determined?",
+      "text": "Fees depend on the programme, duration, number of participants, delivery format, level of customisation and implementation requirements. We share a proposal after understanding the institution's needs."
+    },
+    {
+      "title": "Does Naavi provide certificates for workshops and programmes?",
+      "text": "Participation or completion certificates may be provided for eligible programmes, subject to the programme structure. Such certificates should not be confused with statutory qualifications or externally accredited certifications."
+    },
+    {
+      "title": "Can Naavi assist with Cambridge and IB certification or authorisation processes?",
+      "text": "We can provide guidance, academic preparation, curriculum support and documentation assistance for institutions pursuing relevant programme authorisation or recognition. Final decisions rest with the respective awarding or authorising organisations."
+    },
+    {
+      "title": "Can Naavi help with school statutory approvals?",
+      "text": "We can assist with planning, documentation guidance and understanding the applicable requirements. Formal approvals, licences and statutory certifications must be secured through the relevant authorities."
+    },
+    {
+      "title": "Does Naavi provide technology solutions?",
+      "text": "Yes. We support customised educational technology solutions, digital workflows, academic monitoring and institutional management requirements."
+    },
+    {
+      "title": "How do we begin working with Naavi?",
+      "text": "The first step is a consultation. We understand your requirements, discuss possible solutions and share a suitable proposal outlining the scope and engagement model."
+    },
+    {
+      "title": "Can individual educators approach Naavi, or do you work only with institutions?",
+      "text": "Both. Individual educators and aspiring teachers can approach us for relevant professional development programmes, while our consultancy and institutional services are designed primarily for organisations."
+    },
+    {
+      "title": "What makes Naavi different from other education consultancies?",
+      "text": "We combine professional development with institutional consulting. Rather than treating faculty training, curriculum, leadership and operations as separate activities, we recognise how they influence one another. Our focus is on practical improvement and sustainable institutional capability."
+    }
+  ],
+  "contact": [
+    "Let's Make Education Better, Together.",
+    "Every institution has a vision. Every educator has the potential to grow. Every educational challenge presents an opportunity to improve.",
+    "Tell us what you are working towards. We would be happy to explore how Naavi can contribute.",
+    "Start a Conversation with Us."
+  ],
+  "fields": [
+    "Full Name",
+    "Institution / Organisation",
+    "Your Designation",
+    "Email Address",
+    "Contact Number",
+    "City / Location",
+    "Area of Interest",
+    "Brief Description of Your Requirements"
+  ],
+  "interests": [
+    "Faculty Workshops and Seminars",
+    "Faculty Training and Development",
+    "Curriculum Development",
+    "Leadership Development",
+    "B.Ed. Fresher Development",
+    "School Improvement and Operations",
+    "New School Setup",
+    "Institutional Transformation",
+    "Technology Solutions",
+    "Other Enquiries"
+  ]
+}
