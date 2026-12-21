@@ -1,0 +1,57 @@
+name: Deploy Naavi to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Create entry points for direct links and refreshes
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs')
+          const { services } = require('./src/content.json')
+          const routes = ['about','services','edutech','approach','programmes','faq','contact','courses','admissions']
+          for (const { slug } of services) routes.push('services/' + slug)
+          for (const route of routes) {
+            fs.mkdirSync('dist/' + route, { recursive: true })
+            fs.copyFileSync('dist/index.html', 'dist/' + route + '/index.html')
+          }
+          fs.copyFileSync('dist/index.html', 'dist/404.html')
+          NODE
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish website
+        id: deployment
+        uses: actions/deploy-pages@v4
