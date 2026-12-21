@@ -16,8 +16,7 @@ const extras = [['/approach#partners','Who We Work With'], ['/about#why','Why Na
 
 function Brand() {
   return <Link className="brand" to="/">
-    <img src={import.meta.env.BASE_URL+'naavi.svg'} alt=""/>
-    <span>Naavi<small>Edu Consulting</small></span>
+    <img src={import.meta.env.BASE_URL+'Naavi-edu-logo.png'} alt="Naavi Edu Consulting" width="675" height="212"/>
   </Link>
 }
 
