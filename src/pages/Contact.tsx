@@ -21,9 +21,9 @@ export default function Contact() {
     <Intro label="Contact Us" copy={data.contact.slice(0,3)}/>
     <section className="wrap block split">
       <div><h2>{data.contact[3]}</h2><h3>Naavi Edu Consulting</h3>
-        <p>Karnataka, India</p>
+        <p>Bengaluru, India</p>
         <a className="row" href={'mailto:'+email}>{email}<ArrowUpRight/></a>
-        <a className="row" href="tel:+919606981268">+91 9606981268 <ArrowUpRight/></a>
+        <a className="row" href="tel:+919606981268">+91-9606981268 <ArrowUpRight/></a>
         <a className="row" href="https://www.naavieduconsulting.com">www.naavieduconsulting.com <ArrowUpRight/></a>
       </div>
       <div><h2>Institutional Enquiry Form</h2>
