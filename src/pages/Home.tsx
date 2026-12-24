@@ -13,7 +13,7 @@ export default function Home() {
       <div>
         <div className="eyebrow">Naavi Edu Consulting</div>
         <h1>Better People.<br/>Stronger Institutions.<br/><em>Meaningful Education.</em></h1>
-        <p>We work with schools, colleges and educational organisations to develop educators, strengthen leadership and improve the way institutions work.</p>
+        <p>Based in Bengaluru, we help schools and colleges across India train teachers, develop academic leaders and improve classroom practice.</p>
         <div className="actions">
           <Action to="/services" text="Explore Our Services"/>
           <Link className="secondary" to="/about">About Naavi <ArrowUpRight size={19}/></Link>

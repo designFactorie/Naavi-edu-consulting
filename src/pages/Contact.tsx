@@ -24,7 +24,7 @@ export default function Contact() {
         <p>Bengaluru, India</p>
         <a className="row" href={'mailto:'+email}>{email}<ArrowUpRight/></a>
         <a className="row" href="tel:+919606981268">+91-9606981268 <ArrowUpRight/></a>
-        <a className="row" href="https://www.naavieduconsulting.com">www.naavieduconsulting.com <ArrowUpRight/></a>
+        <a className="row" href="https://naavieduconsulting.com">naavieduconsulting.com <ArrowUpRight/></a>
       </div>
       <div><h2>Institutional Enquiry Form</h2>
         <form onSubmit={prepare} onChange={()=>setDraft('')}>
