@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { BookOpen, Landmark, Sprout, ArrowUpRight } from 'lucide-react'
-import photo from '../assets/hero_updated.png'
+import photo from '../assets/faculty-workshop.webp'
 import data from '../content.json'
 import { Action, Entries, FAQ } from '../components/Content'
 
@@ -20,7 +20,7 @@ export default function Home() {
         </div>
       </div>
       <div className="portrait">
-        <img src={photo} alt="An educator in a classroom"/>
+        <img src={photo} alt="A facilitator uses a flip chart to lead a workshop for educators"/>
         <span className="tiles" aria-hidden="true"/>
       </div>
     </section>
