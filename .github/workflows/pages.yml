@@ -25,19 +25,6 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - name: Create entry points for direct links and refreshes
-        run: |
-          node <<'NODE'
-          const fs = require('node:fs')
-          const { services } = require('./src/content.json')
-          const routes = ['about','services','edutech','approach','programmes','faq','contact','courses','admissions']
-          for (const { slug } of services) routes.push('services/' + slug)
-          for (const route of routes) {
-            fs.mkdirSync('dist/' + route, { recursive: true })
-            fs.copyFileSync('dist/index.html', 'dist/' + route + '/index.html')
-          }
-          fs.copyFileSync('dist/index.html', 'dist/404.html')
-          NODE
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
