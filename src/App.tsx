@@ -69,7 +69,7 @@ function Site() {
       <div className="footer-brand"><Brand/></div>
       {[links,extras].map(group=><div className="footer-links" key={group[0][0]}>{group.map(([url,title])=><Link key={url} to={url}>{title}</Link>)}</div>)}
       <div className="footer-contact"><a href="mailto:naavieduconsulting@gmail.com">naavieduconsulting@gmail.com</a>
-        <a href="tel:+919606981268">+91 9606981268</a>
+        <a href="tel:+919606981268">+91-9606981268</a>
         <p>© {new Date().getFullYear()} Naavi Edu Consulting</p></div>
     </footer>
   </>
