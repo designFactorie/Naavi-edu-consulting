@@ -6,7 +6,7 @@ import path from "path"
 // https://vite.dev/config/
 export default defineConfig(({ mode }) => ({
   plugins: [react(), tailwindcss()],
-  base: mode === "production" ? "/Naavi-edu-consulting/" : "/NDRKTTA3/",
+  base: mode === "production" ? "/" : "/NDRKTTA3/",
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
