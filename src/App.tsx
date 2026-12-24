@@ -5,7 +5,7 @@ import Home from './pages/Home'
 import Contact from './pages/Contact'
 import { About, Approach, Programmes, Questions } from './pages/Overview'
 import { Services, Service } from './pages/Services'
-import data from './content.json'
+import { metadata, pages } from './seo'
 import { Action } from './components/Content'
 
 const links = [
@@ -34,16 +34,22 @@ function Header() {
   </header>
 }
 
-function Site() {
+export function Site() {
   const {pathname,hash} = useLocation()
+  const path = pathname.replace(/\/*$/, '/')
   useEffect(()=>{
-    const title = [...links,...extras].find(([url])=>url===pathname)?.[1]
-      ?? data.services.find(s=>pathname==='/services/'+s.slug)?.title
-    document.title = title && pathname!=='/' ? title+' | Naavi Edu Consulting' : 'Naavi Edu Consulting'
+    if (pages[path]) {
+      const {title, description, url} = metadata(path)
+      document.title = title
+      document.querySelector('link[rel="canonical"]')?.setAttribute('href', url)
+      for (const [key, value] of Object.entries({description, 'og:title': title, 'og:description': description, 'og:url': url})) {
+        document.querySelector('meta[name="'+key+'"],meta[property="'+key+'"]')?.setAttribute('content', value)
+      }
+    }
     const target = document.getElementById(hash.slice(1))
     if(target) target.scrollIntoView()
     else window.scrollTo(0,0)
-  },[pathname,hash])
+  },[path,hash])
   return <>
     <Header key={pathname+hash}/>
     <main>
@@ -51,6 +57,7 @@ function Site() {
         <Route path="/" element={<Home/>}/>
         <Route path="/about" element={<About/>}/>
         <Route path="/services" element={<Services/>}/>
+        <Route path="/services/edutech" element={<Navigate to="/edutech/" replace/>}/>
         <Route path="/services/:slug" element={<Service/>}/>
         <Route path="/edutech" element={<Service tech/>}/>
         <Route path="/approach" element={<Approach/>}/>
@@ -61,7 +68,7 @@ function Site() {
         <Route path="/admissions" element={<Navigate to="/contact" replace/>}/>
         <Route path="*" element={<Navigate to="/" replace/>}/>
       </Routes>
-      {pathname!=='/contact' && <section className="band"><div className="wrap closing">
+      {path!=='/contact/' && <section className="band"><div className="wrap closing">
         <h2>Let’s make education better, together.</h2><Action to="/contact" text="Let’s Work Together"/>
       </div></section>}
     </main>
@@ -78,3 +85,4 @@ function Site() {
 export default function App() {
   return <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/,'')}><Site/></BrowserRouter>
 }
+export { pages, metadata, origin, brand } from './seo'
